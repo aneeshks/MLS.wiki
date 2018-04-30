@@ -10,4 +10,4 @@ Goal: Minimize J(Q0, Q1)
 
 Name: Square Error cost function
 
-This is always gonna to be convex function 
+This is always gonna to be convex function, hence converge always to global minima 
