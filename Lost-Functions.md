@@ -9,3 +9,5 @@ Cost function: J(Q0, Q1) = {(1/2m)*sigma[1,m](h(Q)(xi) - y(x(i)))^2}
 Goal: Minimize J(Q0, Q1)
 
 Name: Square Error cost function
+
+This is always gonna to be convex function 
