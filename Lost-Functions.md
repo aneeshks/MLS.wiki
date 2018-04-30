@@ -1,5 +1,6 @@
-1) Linear two variables
+1) Linear Regression
 
-J(Q0, Q1) = {(1/2m)*sigma[1,m](h(Q)(xi) - y(x(i)))^2}
-Cost function: J(Q0, Q1), We minimize Cost
-
+Hypothesis: hQ(x) = Q0 + Q1X
+Parameters: Q0, Q1
+Cost function: J(Q0, Q1) = {(1/2m)*sigma[1,m](h(Q)(xi) - y(x(i)))^2}
+Goal: Minimize J(Q0, Q1)
